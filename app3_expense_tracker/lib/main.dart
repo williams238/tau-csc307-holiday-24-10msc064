@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'screens/home_screen.dart';
+import 'theme.dart';
 
 void main() => runApp(const ExpenseApp());
 
@@ -12,7 +13,7 @@ class ExpenseApp extends StatelessWidget {
     return MaterialApp(
       title: 'Expense Tracker',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorSchemeSeed: Colors.indigo),
+      theme: appTheme(const Color(0xFF6A1B9A)),
       home: const HomeScreen(),
     );
   }

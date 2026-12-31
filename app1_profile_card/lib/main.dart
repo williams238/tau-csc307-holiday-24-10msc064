@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'screens/profile_screen.dart';
+import 'theme.dart';
 
 void main() => runApp(const ProfileApp());
 
@@ -14,18 +15,14 @@ class ProfileApp extends StatefulWidget {
 class _ProfileAppState extends State<ProfileApp> {
   bool _isDark = false;
 
-  ThemeData _theme(Brightness brightness) => ThemeData(
-        colorSchemeSeed: Colors.indigo,
-        brightness: brightness,
-      );
-
   @override
   Widget build(BuildContext context) {
+    const seed = Color(0xFF283593);
     return MaterialApp(
       title: 'Student ID',
       debugShowCheckedModeBanner: false,
-      theme: _theme(Brightness.light),
-      darkTheme: _theme(Brightness.dark),
+      theme: appTheme(seed),
+      darkTheme: appTheme(seed, Brightness.dark),
       themeMode: _isDark ? ThemeMode.dark : ThemeMode.light,
       home: ProfileScreen(
         isDark: _isDark,

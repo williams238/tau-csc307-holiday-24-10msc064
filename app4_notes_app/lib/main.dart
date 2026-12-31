@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'screens/notes_screen.dart';
+import 'theme.dart';
 
 void main() => runApp(const NotesApp());
 
@@ -12,7 +13,7 @@ class NotesApp extends StatelessWidget {
     return MaterialApp(
       title: 'My Notes',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorSchemeSeed: Colors.deepPurple),
+      theme: appTheme(const Color(0xFFAD1457)),
       home: const NotesScreen(),
     );
   }
